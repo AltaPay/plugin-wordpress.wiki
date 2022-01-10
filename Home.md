@@ -69,7 +69,7 @@ To connect to the payment gateway:
 
 - Navigate to: **WooCommerce > AltaPay Settings**
 
-![altapay_settings_initial](docs/altapay_settings_initial.png)
+![altapay_settings_initial](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_settings_initial.png)
 
 - Complete the Gateway URL, Username and Password fields with the information provided by AltaPay
 - Click on **Create Page** button **_(mandatory)_**
@@ -84,7 +84,7 @@ If you face any issue click on **Refresh connection** button, this will fetch th
 
     To synchronize the terminals with the gateway, click on the **Synchronize payment methods** button. This will fetch the latest terminals from the gateway and will automatically configure based on the store country.
 
-    ![altapay_settings_terminal_selection](docs/altapay_settings_terminal_selection.png)
+    ![altapay_settings_terminal_selection](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_settings_terminal_selection.png)
 
 2. **Using script file** 
 
@@ -107,12 +107,12 @@ For the AltaPay payment method to appear in the checkout page:
 - Navigate to WooCommerce > Settings
 - Click on the **Payments** tab.
 
-![altapay_woocommerce_payment_methods](docs/altapay_woocommerce_payment_methods.png)
+![altapay_woocommerce_payment_methods](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_woocommerce_payment_methods.png)
 
 - For each AltaPay payment terminal, there must be a payment method. Refresh the page if you do not see any.
 - Click on the desired payment terminal.
 
-![altapay_terminal_woocommerce_checkout_page_settings](docs/altapay_terminal_woocommerce_checkout_page_settings.png)
+![altapay_terminal_woocommerce_checkout_page_settings](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_terminal_woocommerce_checkout_page_settings.png)
 
 - Enable the payment terminal.
 - Complete the text field "Title"; this field will appear in the checkout page as the title of the payment terminal.
@@ -125,7 +125,7 @@ For the AltaPay payment method to appear in the checkout page:
 - Navigate to: Plugins > Installed Plugins
 - If there is a new version of the plug-in, you should see a warning message, as is shown in the image below.
 
-![configuring_woocommerce](docs/update_plugin.png)
+![configuring_woocommerce](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/update_plugin.png)
 
 - Click on the "update now" link.
 
@@ -177,7 +177,7 @@ For the case when checkout fails with error "Could not create the payment reques
 
 The setting is located is in: WooCommerce > Settings > Shipping > Shipping Options:
 
-![troubleshooting_woocommerce](docs/troubleshooting_woocommerce.png)
+![troubleshooting_woocommerce](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/troubleshooting_woocommerce.png)
 
 
 ## Providing error logs to support team
