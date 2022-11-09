@@ -19,6 +19,8 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 
 [Configuration](#configuration)
 
+[Subscriptions](#subscriptions)
+
 [Synchronize payment methods](#synchronize-payment-methods)
 
 [Reconcile Orders](#reconcile-orders)
@@ -79,6 +81,14 @@ To connect to the payment gateway:
 
 This will populate all the available terminals for the currenct API user.
 If you face any issue click on **Refresh connection** button, this will fetch the terminals again and populate the list.
+
+## Subscriptions
+
+AltaPay plugin is compatible with the [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) extension to accept recurring payments in your WooCommerce store.
+
+> Note:
+>
+> Currently, AltaPay plugin supports recurring payments with the credit card terminal only.
 
 ## Synchronize payment methods
 
@@ -157,7 +167,7 @@ In order to reconcile payments please follow the steps below:
 
 1. From the admin panel, navigate to: **WooCommerce > Orders**
 2. Select the order you want to view.
-3. Copy the Reconciliation Identifier from the **Reconciliation Identifier** section on the right side.
+3. Copy the Reconciliation Identifier from the **Reconciliation Details** section.
 
    ![wordpress_order_view](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_wp_order_reconcile_view.jpg)
 
@@ -183,7 +193,8 @@ Minimum system requirements are:
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.0.3, WooCommerce 7.0.0 and PHP 8.1
+- WordPress 6.0.3, WooCommerce 7.0.1 and PHP 8.1
+
 
 # Troubleshooting
 
