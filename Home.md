@@ -169,7 +169,12 @@ In order to reconcile payments please follow the steps below:
 2. Select the order you want to view.
 3. Copy the Reconciliation Identifier from the **Reconciliation Details** section.
 
-   ![wordpress_order_view](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_wp_order_reconcile_view.jpg)
+   ![wp_order_view](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_wp_order_reconcile_view.jpg)
+
+    Or export the reconciliation data to CSV using the `Export Reconciliation Data` button on the top of `Orders` page.
+
+   ![export_reconciliation_data](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/export_reconciliation_data.png)
+   ![wp_orders_csv](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/orders_csv.png)
 
 4. Navigate to AltaPay Gateway dashboard
 5. Click on **FUNDING FILES** under **FINANCES** menu
@@ -186,14 +191,14 @@ In order to reconcile payments please follow the steps below:
 # Supported versions
 
 Minimum system requirements are:
-- WordPress min. 5.0 – max. 6.0.1
-- WooCommerce min. 3.9.0 – max. 6.8.0
-- PHP 7.2+
+- WordPress min. 5.0 – max. 6.1.1
+- WooCommerce min. 3.9.0 – max. 7.1.0
+- PHP 7.2 and above
 - PHP-bcmath library installed.
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.0.3, WooCommerce 7.0.1 and PHP 8.1
+- WordPress 6.1.1, WooCommerce 7.1.0 and PHP 8.1
 
 
 # Troubleshooting
