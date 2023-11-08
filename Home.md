@@ -105,7 +105,7 @@ Choose one of the below options from `Checkout form style` dropdown to change th
 
 - `Legacy` Choose this option if legacy form is enabled from the gateway side.
 <br><br>
-    ![altpay_checkout_form_style_settings.png](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_cc_legacy_form.png)
+    ![altapay_cc_legacy_form.png](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_cc_legacy_form.png)
 <br><br>
 - `Checkout` Select the option to show the Credit Card form in a modern look. Make sure the checkout form is enabled from the gateway side.
 <br><br>
@@ -229,7 +229,7 @@ AltaPay plugin is compatible with the [WooCommerce Subscriptions](https://woocom
 
 > Note:
 >
-> Currently, AltaPay plugin supports recurring payments with the credit card  and vipps terminal only.
+> Currently, AltaPay plugin supports recurring payments with the `Credit Card`, `MobilePay` and `Vipps` terminal only.
 
 ## Reconcile Orders
 In order to reconcile payments please follow the steps below:
@@ -271,14 +271,14 @@ In order to reconcile payments please follow the steps below:
 ## Supported versions
 
 Minimum system requirements are:
-- WordPress min. 5.0 – max. 6.3.1
+- WordPress min. 5.0 – max. 6.3.2
 - WooCommerce min. 3.9.0 – max. 8.1.1
-- PHP 7.3 and above
+- PHP 7.4 and above
 - PHP-bcmath library installed.
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.3.1, WooCommerce 8.1.1 and PHP 8.1
+- WordPress 6.3.2, WooCommerce 8.1.1 and PHP 8.1
 
 
 ## Troubleshooting
