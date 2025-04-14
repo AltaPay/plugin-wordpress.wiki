@@ -53,6 +53,8 @@ We highly recommend gathering all the below information before starting the inst
 
 - AltaPay credentials for the payment gateway, terminals and custom gateway (i.e. yourShopName.altapaysecure.com). These will be provided by AltaPay.
 
+> **Note:** If the API user credentials have not yet been created, refer to the [Creating a New API User](#creating-a-new-api-user) section for step-by-step instructions.
+
 
 ## Installation
 
@@ -159,20 +161,20 @@ For the AltaPay payment method to appear in the checkout page:
 
     ![altapay_terminal_woocommerce_checkout_page_settings](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_terminal_woocommerce_checkout_page_settings.jpg)
 
-- Complete the details, using the notes below for guidance.
+  - Complete the details, using the notes below for guidance.
 
-    | Field | Description |
-    | --- | --- |
-    | Enable/Disable | Enable or Disable the payment terminal. |
-    | Title | This field will appear in the checkout page as the title of the payment terminal. |
-    | Description | This field must contain the message that will appear for the customer in the checkout page and describes the payment terminal. |
-    | Payment action | Make payment authorized or authorized and captured. |
-    | Icon | Select image icon to display on checkout page. |
-    | Secret | Add the payment method secret as defined in the AltaPay payment gateway to enable checksum validation. To disable checksum validation leave it empty. |
-    | Is Apple Pay? | Check if the terminal is for Apple Pay payments. |
-    | Apple Pay form label | This controls the label shown on Apple Pay popup window. |
-    | Apple Pay Supported Networks | The payment networks the merchant supports. |
-    | Token Control | Enable Customer Token Control. |
+      | Field                        | Description                                                                                                                                           |
+      |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+      | Enable/Disable               | Enable or Disable the payment terminal.                                                                                                               |
+      | Title                        | This field will appear in the checkout page as the title of the payment terminal.                                                                     |
+      | Description                  | This field must contain the message that will appear for the customer in the checkout page and describes the payment terminal.                        |
+      | Payment action               | Make payment authorized or authorized and captured.                                                                                                   |
+      | Icon                         | Select image icon to display on checkout page.                                                                                                        |
+      | Secret                       | Add the payment method secret as defined in the AltaPay payment gateway to enable checksum validation. To disable checksum validation leave it empty. |
+      | Is Apple Pay?                | Check if the terminal is for Apple Pay payments.                                                                                                      |
+      | Apple Pay form label         | This controls the label shown on Apple Pay popup window.                                                                                              |
+      | Apple Pay Supported Networks | The payment networks the merchant supports.                                                                                                           |
+      | Token Control                | Enable Customer Token Control.                                                                                                                        |
 - Save the changes.
 
 ### Customize the checkout page
@@ -198,12 +200,12 @@ To capture the order follow the below steps:
 
 * Navigate to **WooCommerce** > **Orders**
 * Open an order that you want to capture
-* Scroll to **AltaPay actions** section
-* Select the **Capture** tab (selected by default)
+* Find **AltaPay Payment Actions** box on the top right side
+* Click the **Capture** button which will open a popup
 * Change the quantities of the items for a partial capture
 * Click on **Capture** button
 
-   ![capture_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/capture_order.png)
+   ![capture_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/capture_order_popup.png)
 
 ## Refund Payment
 
@@ -211,12 +213,12 @@ To refund the order follow the below steps:
 
 * Navigate to **WooCommerce** > **Orders**
 * Open an order that you want to refund
-* Scroll to **AltaPay actions** section
-* Select **Refund** tab
+* Find **AltaPay Payment Actions** box on the top right side
+* Click the **Refund** button which will open a popup
 * Change the quantities of the items for a partial refund
 * Click on **Refund** button
 
-   ![refund_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order.png)
+   ![refund_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order_popup.png)
 > Note:
 >
 > When the status of an order is manually changed to 'Completed', the plug-in will automatically try > to capture this order – there is no need for any setup for this.
@@ -268,17 +270,38 @@ In order to reconcile payments please follow the steps below:
 >
 > If you customized the plugin source code, the changes may be overwritten in the update process.
 
+## Creating a New API User
+
+To create a new API user in your AltaPay account, please follow these steps:
+
+- Log in to your AltaPay account.
+- From the left menu, navigate to **Settings** > **API Keys**.
+
+    ![api_keys](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/api_keys.png)
+    
+- Click on the **Create New API Key** button from top right corner.
+- Fill in the required fields:
+    - **Your current password**  
+    - **Username**  
+    - **Password**  
+    - **Assign Shops**
+    
+    ![create_api_key](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/create_api_key.png)
+- After entering the details, click **Create**.
+
+The new credentials can now be used as the API Username and API Password in your AltaPay settings.
+
 ## Supported versions
 
 Minimum system requirements are:
-- WordPress min. 5.0 – max. 6.5
-- WooCommerce min. 3.9.0 – max. 8.7.0
+- WordPress min. 5.0 – max. 6.7.2
+- WooCommerce min. 3.9.0 – max. 9.7.1
 - PHP 7.4 and above
 - PHP-bcmath library installed.
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.5, WooCommerce 8.7.0 and PHP 8.1
+- WordPress 6.7.2, WooCommerce 9.7.1 and PHP 8.2
 
 
 ## Troubleshooting
