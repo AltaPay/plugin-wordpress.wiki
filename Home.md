@@ -206,6 +206,7 @@ To capture the order follow the below steps:
 * Change the quantities of the items for a partial capture
 * Click on **Capture** button
 
+   ![capture_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/capture_order.png)
    ![capture_order_popup](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/capture_order_popup.png)
 
 ## Refund Payment
@@ -219,6 +220,7 @@ To refund the order follow the below steps:
 * Change the quantities of the items for a partial refund
 * Click on **Refund** button
 
+   ![refund_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order.png)
    ![refund_order_popup](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order_popup.png)
 > Note:
 >
@@ -295,14 +297,14 @@ The new credentials can now be used as the API Username and API Password in your
 ## Supported versions
 
 Minimum system requirements are:
-- WordPress min. 5.0 – max. 6.8
-- WooCommerce min. 3.9.0 – max. 9.8.1
+- WordPress min. 5.0 – max. 6.8.1
+- WooCommerce min. 3.9.0 – max. 9.9.4
 - PHP 7.4 and above
 - PHP-bcmath library installed.
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.8, WooCommerce 9.8.1 and PHP 8.2
+- WordPress 6.8.1, WooCommerce 9.9.4 and PHP 8.2
 
 
 ## Troubleshooting
