@@ -23,6 +23,8 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 
 * [Checkout form styling](#checkout-form-styling)
 
+* [Payment page layout](#payment-page-layout)
+
 * [Configure fraud detection](#configure-fraud-detection)
 
 * [Synchronize payment methods](#synchronize-payment-methods)
@@ -120,10 +122,24 @@ Choose one of the below options from `Checkout form style` dropdown to change th
 
 >  Follow [Customize the checkout page](#customize-the-checkout-page) section for more information on payment page styling.
 
+### Payment page layout
+
+Choose one of the below options from **Payment page layout** dropdown to select the layout type for payment page.
+
+![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/payment_page_layout.png)
+
+- `Default` This will use the styling from the checkout/theme.
+
+  ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/altapay_cc_checkout_form.png)
+
+- `Checkout Independent` This will show the payment page independent from the theme styling. This will provide a visually appealing appearance seamlessly, without conflicting with the theme styling.
+
+  ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/independent_payment_page_layout.png)
+
 ### Configure fraud detection
 
 If you wish to enable fraud detection service and release/refund if fraud is detected then refer to the below screenshot.
-
+ 
 ![fraud_detection_service](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/fraud_detection_service.png)
 
 
@@ -224,6 +240,7 @@ To refund the order follow the below steps:
 
    ![refund_order](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order.png)
    ![refund_order_popup](https://github.com/AltaPay/plugin-wordpress/blob/main/docs/refund_order_popup.png)
+
 > Note:
 >
 > When the status of an order is manually changed to 'Completed', the plug-in will automatically try > to capture this order – there is no need for any setup for this.
@@ -300,13 +317,13 @@ The new credentials can now be used as the API Username and API Password in your
 
 Minimum system requirements are:
 - WordPress min. 5.0 – max. 6.8.2
-- WooCommerce min. 3.9.0 – max. 10.2.1
+- WooCommerce min. 3.9.0 – max. 10.2.2
 - PHP 7.4 and above
 - PHP-bcmath library installed.
 - PHP-curl MUST be enabled.
 
 The latest tested version is:
-- WordPress 6.8.2, WooCommerce 10.2.1 and PHP 8.2
+- WordPress 6.8.2, WooCommerce 10.2.2 and PHP 8.4
 
 
 ## Troubleshooting
